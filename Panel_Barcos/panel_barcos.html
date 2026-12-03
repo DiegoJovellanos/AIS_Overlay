@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Barcos AIS — panel remoto</title>
+    <link rel="stylesheet" href="./panel_barcos.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <h1>Barcos AIS</h1>
+        <span id="st"></span>
+      </header>
+      <main>
+        <div class="actions">
+          <button id="swap" disabled>Intercambiar datos (selecciona 2)</button>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>ID / Seleccionar</th>
+              <th>Nombre</th>
+              <th>Organismo</th>
+              <th>Estado</th>
+              <th>Tipo de buque</th>
+              <th>Ubicación</th>
+              <th>MMSI</th>
+              <th>Notas</th>
+              <th>Color</th>
+              <th>Posición</th>
+              <th>Visto</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="tb"></tbody>
+        </table>
+      </main>
+    </div>
+    <script src="./panel_barcos.js"></script>
+  </body>
+</html>
